@@ -1,0 +1,12 @@
+# EXACTLY two services. Part 1 of scripts/verify-phase-04-pi.sh asserts that
+# discovery yields one `discovery.docker_compose_service_<name>` finding per
+# service and a `services_detected` metric of 2. Adding or removing a service
+# here without updating that assertion will (correctly) break the harness.
+services:
+  web:
+    image: node:20-alpine
+    command: ["node", "-e", "setInterval(() => {}, 1000)"]
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: fixture

@@ -1,0 +1,9 @@
+{
+  "name": "eos-detect-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A marker-bearing detection fixture for the Phase 0.4 discovery engine. See README.md — do not add dependencies; the findings are asserted exactly.",
+  "engines": {
+    "node": ">=20"
+  }
+}
